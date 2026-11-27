@@ -1,0 +1,25 @@
+{
+  "repo": "render-in-2026-setup",
+  "product": "Render In 2026 Setup",
+  "product_title": "Render In 2026 Setup",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "115-zentool-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "render-in",
+    "render-app",
+    "render-2026",
+    "render-in-app",
+    "desktop-utility",
+    "windows-tools",
+    "how-to-install-render",
+    "how-to-setup-render",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art"
+}
